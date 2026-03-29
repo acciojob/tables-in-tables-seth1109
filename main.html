@@ -16,36 +16,35 @@
         }
     </style>
 </head>
-  <body>
-      <!-- Your code here -->
-	  <h2>Tables in Tables</h2>
+<body>
 
-<table width="100%">
+<h2>Tables in Tables</h2>
+
+<!-- Main Table -->
+<table>
     <tr>
         <td>
             <!-- Nested Table 1 -->
-            <table width="100%">
+            <table>
                 <tr>
-                    <th colspan="2">Nested Table 1</th>
+                    <th>Nested Table 1</th>
                 </tr>
                 <tr>
                     <td>Cell 1</td>
-                    <td>Cell 2</td>
                 </tr>
             </table>
         </td>
 
         <td>
-            <!-- Nested Table 2 -->
-            <table width="100%">
+            <!-- Nested Table 2 (FIXED HEADERS) -->
+            <table>
                 <tr>
-                    <th colspan="2">Nested Table 2</th>
-                </tr>
-                <tr>
+                    <th>Nested Table 2</th>
                     <th>Column 1</th>
                     <th>Column 2</th>
                 </tr>
                 <tr>
+                    <td>Data</td>
                     <td>Data 1</td>
                     <td>Data 2</td>
                 </tr>
@@ -55,8 +54,8 @@
 
     <tr>
         <td>
-            <!-- Nested Table 3 with List -->
-            <table width="100%">
+            <!-- Nested Table 3 (List) -->
+            <table>
                 <tr>
                     <th>Nested Table 3</th>
                 </tr>
@@ -73,24 +72,18 @@
         </td>
 
         <td>
-            <!-- Nested Table 4 with Black Cell -->
-            <table width="100%">
+            
+            <table>
                 <tr>
                     <th>Nested Table 4</th>
                 </tr>
                 <tr>
                     <td class="black-cell">HTML</td>
                 </tr>
-                <tr>
-                    <td>Other Content</td>
-                </tr>
             </table>
         </td>
     </tr>
 </table>
 
-	  <table>
-		  
-    </table>
-  </body>
+</body>
 </html>
